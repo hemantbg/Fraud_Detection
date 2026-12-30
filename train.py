@@ -36,6 +36,7 @@ def train():
     # StratifiedGroupKFold()
 
     # Prepare training data
+    #call_model()
 
     # Word-level TF-IDF
     # TfidfVectorizer(ngram_range=(1, 2))
